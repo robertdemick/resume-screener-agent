@@ -1,2 +1,7 @@
-# resume-screener-agent
-A Claude Code subagent that screens resumes against a job description
+# Never commit candidate data or job descriptions
+candidates/
+*.pdf
+*.docx
+*.doc
+output/
+results/
